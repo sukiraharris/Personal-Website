@@ -600,3 +600,217 @@ body {
 @media (max-width: 900px) {
   .cd-nv { grid-template-columns: 1fr; }
 }
+
+/* ---------- Canine biomechanics (photos left, text right) ---------- */
+.cd-dog {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  margin-top: clamp(48px, 8vh, 96px);
+  padding-top: clamp(48px, 8vh, 96px);
+  border-top: 1px solid rgba(239, 231, 220, 0.18);
+}
+
+.cd-dog .cd-desc + .cd-desc {
+  margin-top: -8px;
+}
+
+.cd-dog-shots {
+  position: relative;
+  padding: 0 clamp(40px, 9vw, 150px) clamp(60px, 10vw, 140px) 0;
+}
+
+.cd-dog .cd-frame {
+  margin: 0;
+}
+
+.cd-dog .cd-frame:hover {
+  transform: rotate(0deg) translateY(-4px);
+}
+
+.cd-dog figcaption {
+  padding-top: 8px;
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #4a4240;
+}
+
+.cd-dog-main {
+  transform: rotate(-0.8deg);
+}
+
+.cd-dog-main img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: 40% 70%;
+}
+
+.cd-dog-main .cd-tape {
+  left: 12%;
+  right: auto;
+  transform: rotate(-5deg);
+}
+
+.cd-dog-inset {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: clamp(130px, 17vw, 230px);
+  transform: rotate(2deg);
+}
+
+.cd-dog-inset img {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: 30% 12%;
+}
+
+/* headline numbers */
+.cd-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 8px 0 26px;
+  padding: 18px 0;
+  list-style: none;
+  border-top: 1px solid rgba(239, 231, 220, 0.25);
+  border-bottom: 1px solid rgba(239, 231, 220, 0.25);
+}
+
+.cd-stats li {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cd-stats strong {
+  font-family: 'Oswald', 'Arial Narrow', sans-serif;
+  font-size: clamp(28px, 2.6vw, 42px);
+  font-weight: 500;
+  line-height: 1;
+  color: var(--cream);
+}
+
+.cd-stats span {
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: rgba(239, 231, 220, 0.7);
+}
+
+@media (max-width: 900px) {
+  .cd-dog { grid-template-columns: 1fr; }
+  .cd-dog .cd-text { order: -1; }
+}
+
+@media (max-width: 560px) {
+  .cd-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---------- Canine results charts (drawn from the project CSVs) ---------- */
+.cd-results {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 2.5vw, 40px);
+  max-width: 1400px;
+  margin: clamp(40px, 6vh, 72px) auto 0;
+}
+
+.cd-chart {
+  margin: 0;
+  padding: 20px 20px 14px;
+  border: 1px solid rgba(239, 231, 220, 0.16);
+  border-radius: 6px;
+  background: rgba(239, 231, 220, 0.03);
+}
+
+.cd-chart figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.cd-chart figcaption strong {
+  font-family: 'Oswald', 'Arial Narrow', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--cream);
+}
+
+.cd-chart figcaption span,
+.cd-key {
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: rgba(239, 231, 220, 0.7);
+}
+
+.cd-key {
+  margin: 0 0 6px;
+}
+
+.cd-key i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 6px 0 0;
+  border-radius: 2px;
+  vertical-align: -1px;
+}
+
+.cd-key i + * , .cd-key i:not(:first-child) {
+  margin-left: 12px;
+}
+
+.cd-key .cd-key-line {
+  height: 1px;
+  width: 14px;
+  vertical-align: 3px;
+  background: rgba(239, 231, 220, 0.35);
+}
+
+.cd-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  font-family: 'Courier Prime', 'Courier New', monospace;
+}
+
+.cd-chart .grid { stroke: rgba(239, 231, 220, 0.1); stroke-width: 1; }
+.cd-chart .axis { stroke: rgba(239, 231, 220, 0.4); stroke-width: 1; }
+.cd-chart .tick { font-size: 10px; fill: rgba(239, 231, 220, 0.55); }
+.cd-chart .lab { font-size: 11px; fill: rgba(239, 231, 220, 0.8); }
+.cd-chart .val { font-size: 11px; fill: var(--cream); }
+.cd-chart .cell { font-size: 13px; fill: var(--cream); }
+.cd-chart .pair { stroke: rgba(239, 231, 220, 0.22); stroke-width: 1; }
+.cd-chart .mean { stroke: var(--cream); stroke-width: 2; }
+.cd-chart .ring { stroke: var(--dark); stroke-width: 2; }
+.cd-chart path:hover, .cd-chart rect:hover, .cd-chart circle:hover { opacity: 0.85; }
+
+/* screen-reader table behind the bar chart */
+.cd-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 1000px) {
+  .cd-results { grid-template-columns: 1fr; max-width: 520px; }
+}
+
+.cd-key .cd-key-mean {
+  height: 2px;
+  vertical-align: 2px;
+  background: var(--cream);
+}
