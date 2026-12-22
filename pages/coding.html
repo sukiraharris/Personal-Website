@@ -33,17 +33,46 @@
                     </div>
                     <p class="cd-intro">A collection of technical projects exploring systems, tools, and solutions.</p>
                     <ol class="cd-index">
-                        <li><a href="#optomotor-response"><span>/ 01</span>Optomotor Response in 3D</a></li>
-                        <li><a href="#neuro-verse"><span>/ 02</span>Neuro-Verse</a></li>
-                        <li><a href="#map-your-degree"><span>/ 03</span>Map Your Degree</a></li>
-                        <li><a href="#technical-credit"><span>/ 04</span>TC-ADR Manager</a></li>
-                        <li><a href="#canine-biomechanics"><span>/ 05</span>Canine Biomechanics</a></li>
+                        <li><a href="#canine-biomechanics"><span>/ 01</span>Canine Biomechanics</a></li>
+                        <li><a href="#optomotor-response"><span>/ 02</span>Optomotor Response in 3D</a></li>
+                        <li><a href="#neuro-verse"><span>/ 03</span>Neuro-Verse</a></li>
+                        <li><a href="#map-your-degree"><span>/ 04</span>Map Your Degree</a></li>
+                        <li><a href="#technical-credit"><span>/ 05</span>TC-ADR Manager</a></li>
                     </ol>
                 </header>
 
-                <article class="cd-project cd-omr" id="optomotor-response">
+                <article class="cd-project cd-omr cd-dog" id="canine-biomechanics">
+                    <a class="cd-dog-shots" href="canine-biomechanics.html" aria-label="Open the Markerless Canine Biomechanics project">
+                        <figure class="cd-frame cd-dog-main">
+                            <span class="cd-tape" aria-hidden="true"></span>
+                            <img src="../Images/web/canine/tunnel-pose.jpg" alt="A border collie exiting an agility tunnel with predicted pose landmarks and skeleton drawn over its body" />
+                            <figcaption>Pose predictions &middot; tunnel exit</figcaption>
+                        </figure>
+                        <figure class="cd-frame cd-dog-inset">
+                            <img src="../Images/web/canine/aframe-pose.jpg" alt="A dog cresting an agility A-frame with tracked landmarks along its head, spine and legs" />
+                            <figcaption>A-frame</figcaption>
+                        </figure>
+                    </a>
                     <div class="cd-text">
                         <p class="cd-num"><span>01</span><span>/ Project One</span></p>
+                        <h2 class="cd-name">Markerless Canine <span class="nowrap">Biomechanics</span></h2>
+                        <p class="cd-kind">Northeastern &middot; INTERACT Animal Lab &middot; Computer Vision</p>
+                        <p class="cd-desc">Can you measure how a dog moves from ordinary agility video, without markers or a motion-capture lab? I designed a 17-point anatomical skeleton, annotated the training frames and trained a two-stage SLEAP model, which first finds the dog and then places each landmark.</p>
+                        <p class="cd-desc">I then built the Python pipeline that turns those predictions into movement data. It filters low-confidence points, fills short gaps, smooths trajectories and normalises everything to the dog’s own body length and orientation. From that it extracts projected joint angles, angular velocity, paw trajectories, velocity and acceleration. Quality control checks which measurements each recording can actually support.</p>
+                        <ul class="cd-stats">
+                            <li><strong>17</strong><span>Landmarks</span></li>
+                            <li><strong>13</strong><span>Agility recordings</span></li>
+                            <li><strong>&minus;43%</strong><span>Centroid error</span></li>
+                            <li><strong>&minus;17%</strong><span>Landmark error after processing</span></li>
+                        </ul>
+                        <p class="cd-credit">Fall 2026 &middot; Research Apprenticeship <span>|</span> Khoury College</p>
+                        <a class="cd-btn" href="canine-biomechanics.html">Enter the Project <span>&rarr;</span></a>
+                    </div>
+                </article>
+
+                <article class="cd-project cd-omr" id="optomotor-response">
+                    <div class="cd-text">
+                        <p class="cd-num"><span>02</span><span>/ Project Two</span></p>
                         <h2 class="cd-name">Optomotor Response <span class="nowrap">in 3D</span></h2>
                         <p class="cd-kind">Harvard &middot; Engert Lab &middot; Computer Vision</p>
                         <p class="cd-desc">A 3D tracking pipeline for studying how medaka and zebrafish of different ages follow moving visual patterns in a deep arena. I stitched four cameras into one panoramic view in MATLAB, then trained SLEAP pose models and triangulated two camera views with Anipose to reconstruct each fish’s posture in 3D.</p>
@@ -62,7 +91,7 @@
                         <img src="../Images/web/neuroverse/brain.jpg" alt="Neuro-Verse: a colour-coded 3D brain with labelled regions and chemical-flow controls" />
                     </a>
                     <div class="cd-text">
-                        <p class="cd-num"><span>02</span><span>/ Project Two</span></p>
+                        <p class="cd-num"><span>03</span><span>/ Project Three</span></p>
                         <h2 class="cd-name">Neuro-Verse</h2>
                         <p class="cd-kind">Interactive 3D Brain &middot; Three.js</p>
                         <p class="cd-desc">An interactive 3D brain that runs in the browser. Rotate and zoom through 34 labelled structures, from the cortex to the brainstem, and switch on seven neurotransmitter and hormone flows like serotonin, dopamine and cortisol to see where they act.</p>
@@ -86,7 +115,7 @@
                     </div>
 
                     <div class="cd-text">
-                        <p class="cd-num"><span>03</span><span>/ Project Three</span></p>
+                        <p class="cd-num"><span>04</span><span>/ Project Four</span></p>
                         <h2 class="cd-name">Map Your Degree</h2>
                         <p class="cd-kind">Degree Planning Tool</p>
                         <p class="cd-desc">An interactive tool designed to help students plan, visualize, and track their degree progress. Map Your Degree provides a clear and customizable path through coursework, making it easier to explore options and stay on track toward graduation.</p>
@@ -102,7 +131,7 @@
             <section class="cd-dark">
                 <article class="cd-project cd-two" id="technical-credit">
                     <div class="cd-text">
-                        <p class="cd-num"><span>04</span><span>/ Project Four</span></p>
+                        <p class="cd-num"><span>05</span><span>/ Project Five</span></p>
                         <h2 class="cd-name"><span class="nowrap">Technical Credit &mdash;</span><br>TC-ADR Manager</h2>
                         <p class="cd-kind">VS Code Extension &middot; Software Architecture</p>
                         <p class="cd-desc">A Visual Studio Code extension that extends Architecture Decision Records (ADRs) to capture Technical Credit information. The extension supports key Technical Credit fields including Benefit, Conditions, Signals, Confidence, Status, and Related Decisions, and offers both Basic and Professional modes along with a dashboard that aggregates Technical-Credit-annotated ADR markdown files.</p>
@@ -124,52 +153,6 @@
                     </div>
                 </article>
 
-                <article class="cd-project cd-two cd-dog" id="canine-biomechanics">
-                    <div class="cd-dog-shots">
-                        <figure class="cd-frame cd-dog-main">
-                            <span class="cd-tape" aria-hidden="true"></span>
-                            <img src="../Images/web/canine/tunnel-pose.jpg" alt="A border collie exiting an agility tunnel with predicted pose landmarks and skeleton drawn over its body" />
-                            <figcaption>Pose predictions &middot; tunnel exit</figcaption>
-                        </figure>
-                        <figure class="cd-frame cd-dog-inset">
-                            <img src="../Images/web/canine/aframe-pose.jpg" alt="A dog cresting an agility A-frame with tracked landmarks along its head, spine and legs" />
-                            <figcaption>A-frame</figcaption>
-                        </figure>
-                    </div>
-                    <div class="cd-text">
-                        <p class="cd-num"><span>05</span><span>/ Project Five</span></p>
-                        <h2 class="cd-name">Markerless Canine <span class="nowrap">Biomechanics</span></h2>
-                        <p class="cd-kind">Northeastern &middot; INTERACT Animal Lab &middot; Computer Vision</p>
-                        <p class="cd-desc">Can you measure how a dog moves from ordinary agility video, without markers or a motion-capture lab? I designed a 17-point anatomical skeleton, annotated the training frames and trained a two-stage SLEAP model, which first finds the dog and then places each landmark.</p>
-                        <p class="cd-desc">I then built the Python pipeline that turns those predictions into movement data. It filters low-confidence points, fills short gaps, smooths trajectories and normalises everything to the dog’s own body length and orientation. From that it extracts projected joint angles, angular velocity, paw trajectories, velocity and acceleration. Quality control checks which measurements each recording can actually support.</p>
-                        <ul class="cd-stats">
-                            <li><strong>17</strong><span>Landmarks</span></li>
-                            <li><strong>13</strong><span>Agility recordings</span></li>
-                            <li><strong>&minus;43%</strong><span>Centroid error</span></li>
-                            <li><strong>&minus;17%</strong><span>Landmark error after processing</span></li>
-                        </ul>
-                        <p class="cd-credit">Fall 2026 &middot; Research Apprenticeship <span>|</span> Khoury College</p>
-                    </div>
-                </article>
-
-                    <div class="cd-results" aria-label="Selected results">
-                        <figure class="cd-chart">
-                            <figcaption><strong>Measurement coverage</strong><span>Mean across 13 recordings &middot; %</span></figcaption>
-                            <p class="cd-key"><i style="background:#5b8fd0"></i>Baseline <i style="background:#d9687a"></i>Processed</p>
-                            <svg viewBox="0 0 360 230" role="img" aria-labelledby="cdr1"><title id="cdr1">Mean measurement coverage across 13 recordings, baseline versus processed</title><line x1="30" x2="360" y1="190.0" y2="190.0" class="grid"/><text x="24" y="194.0" class="tick" text-anchor="end">0</text><line x1="30" x2="360" y1="149.5" y2="149.5" class="grid"/><text x="24" y="153.5" class="tick" text-anchor="end">10</text><line x1="30" x2="360" y1="109.0" y2="109.0" class="grid"/><text x="24" y="113.0" class="tick" text-anchor="end">20</text><line x1="30" x2="360" y1="68.5" y2="68.5" class="grid"/><text x="24" y="72.5" class="tick" text-anchor="end">30</text><line x1="30" x2="360" y1="28.0" y2="28.0" class="grid"/><text x="24" y="32.0" class="tick" text-anchor="end">40</text><path d="M54.0,190 V78.3 Q54.0,74.3 58.0,74.3 H80.0 Q84.0,74.3 84.0,78.3 V190 Z" fill="#5b8fd0"><title>Potential position · Baseline: 28.6%</title></path><text x="69.0" y="68.3" class="val" text-anchor="middle">28.6</text><path d="M86.0,190 V58.5 Q86.0,54.5 90.0,54.5 H112.0 Q116.0,54.5 116.0,58.5 V190 Z" fill="#d9687a"><title>Potential position · Processed: 33.4%</title></path><text x="101.0" y="48.5" class="val" text-anchor="middle">33.4</text><text x="85.0" y="208" class="lab" text-anchor="middle"><tspan x="85.0">Potential</tspan><tspan x="85.0" dy="13">position</tspan></text><path d="M164.0,190 V96.1 Q164.0,92.1 168.0,92.1 H190.0 Q194.0,92.1 194.0,96.1 V190 Z" fill="#5b8fd0"><title>Accepted position · Baseline: 24.2%</title></path><text x="179.0" y="86.1" class="val" text-anchor="middle">24.2</text><path d="M196.0,190 V89.8 Q196.0,85.8 200.0,85.8 H222.0 Q226.0,85.8 226.0,89.8 V190 Z" fill="#d9687a"><title>Accepted position · Processed: 25.7%</title></path><text x="211.0" y="79.8" class="val" text-anchor="middle">25.7</text><text x="195.0" y="208" class="lab" text-anchor="middle"><tspan x="195.0">Accepted</tspan><tspan x="195.0" dy="13">position</tspan></text><path d="M274.0,190 V101.7 Q274.0,97.7 278.0,97.7 H300.0 Q304.0,97.7 304.0,101.7 V190 Z" fill="#5b8fd0"><title>Usable velocity · Baseline: 22.8%</title></path><text x="289.0" y="91.7" class="val" text-anchor="middle">22.8</text><path d="M306.0,190 V96.2 Q306.0,92.2 310.0,92.2 H332.0 Q336.0,92.2 336.0,96.2 V190 Z" fill="#d9687a"><title>Usable velocity · Processed: 24.2%</title></path><text x="321.0" y="86.2" class="val" text-anchor="middle">24.2</text><text x="305.0" y="208" class="lab" text-anchor="middle"><tspan x="305.0">Usable</tspan><tspan x="305.0" dy="13">velocity</tspan></text><line x1="30" x2="360" y1="190" y2="190" class="axis"/></svg>
-                            <table class="cd-sr"><tr><th>Measure</th><th>Baseline</th><th>Processed</th></tr><tr><th>Potential position</th><td>28.6%</td><td>33.4%</td></tr><tr><th>Accepted position</th><td>24.2%</td><td>25.7%</td></tr><tr><th>Usable velocity</th><td>22.8%</td><td>24.2%</td></tr></table>
-                        </figure>
-                        <figure class="cd-chart">
-                            <figcaption><strong>Threshold sensitivity</strong><span>Coverage gain over baseline &middot; percentage points</span></figcaption>
-                            <p class="cd-key">Rows: position step limit (body lengths). Gain at 9/9 settings.</p>
-                            <svg viewBox="0 0 360 240" role="img" aria-labelledby="cdr2"><title id="cdr2">Coverage gain of processed over baseline at each of nine quality-control threshold settings; all positive</title><text x="66" y="45.0" class="tick" text-anchor="end">0.15 BL</text><rect x="76.0" y="12.0" width="76.6" height="58" rx="4" fill="#d9687a" fill-opacity="0.30"><title>Step 0.15 body lengths, angle 10°: +1.23 pp</title></rect><text x="114.3" y="46.0" class="cell" text-anchor="middle">+1.23</text><rect x="156.6" y="12.0" width="76.6" height="58" rx="4" fill="#d9687a" fill-opacity="0.42"><title>Step 0.15 body lengths, angle 15°: +1.29 pp</title></rect><text x="194.9" y="46.0" class="cell" text-anchor="middle">+1.29</text><rect x="237.2" y="12.0" width="76.6" height="58" rx="4" fill="#d9687a" fill-opacity="0.42"><title>Step 0.15 body lengths, angle 25°: +1.29 pp</title></rect><text x="275.5" y="46.0" class="cell" text-anchor="middle">+1.29</text><text x="66" y="107.0" class="tick" text-anchor="end">0.25 BL</text><rect x="76.0" y="74.0" width="76.6" height="58" rx="4" fill="#d9687a" fill-opacity="0.73"><title>Step 0.25 body lengths, angle 10°: +1.44 pp</title></rect><text x="114.3" y="108.0" class="cell" text-anchor="middle">+1.44</text><rect x="156.6" y="74.0" width="76.6" height="58" rx="4" fill="#d9687a" fill-opacity="0.96"><title>Step 0.25 body lengths, angle 15°: +1.55 pp</title></rect><text x="194.9" y="108.0" class="cell" text-anchor="middle">+1.55</text><rect x="237.2" y="74.0" width="76.6" height="58" rx="4" fill="#d9687a" fill-opacity="0.96"><title>Step 0.25 body lengths, angle 25°: +1.55 pp</title></rect><text x="275.5" y="108.0" class="cell" text-anchor="middle">+1.55</text><text x="66" y="169.0" class="tick" text-anchor="end">0.4 BL</text><rect x="76.0" y="136.0" width="76.6" height="58" rx="4" fill="#d9687a" fill-opacity="0.73"><title>Step 0.4 body lengths, angle 10°: +1.44 pp</title></rect><text x="114.3" y="170.0" class="cell" text-anchor="middle">+1.44</text><rect x="156.6" y="136.0" width="76.6" height="58" rx="4" fill="#d9687a" fill-opacity="0.98"><title>Step 0.4 body lengths, angle 15°: +1.55 pp</title></rect><text x="194.9" y="170.0" class="cell" text-anchor="middle">+1.55</text><rect x="237.2" y="136.0" width="76.6" height="58" rx="4" fill="#d9687a" fill-opacity="1.00"><title>Step 0.4 body lengths, angle 25°: +1.57 pp</title></rect><text x="275.5" y="170.0" class="cell" text-anchor="middle">+1.57</text><text x="114.3" y="214" class="tick" text-anchor="middle">10°</text><text x="194.9" y="214" class="tick" text-anchor="middle">15°</text><text x="275.5" y="214" class="tick" text-anchor="middle">25°</text><text x="194.9" y="238" class="lab" text-anchor="middle">Angular threshold</text></svg>
-                        </figure>
-                        <figure class="cd-chart">
-                            <figcaption><strong>Pilot landmark error</strong><span>37 paired landmarks &middot; 9 frames</span></figcaption>
-                            <p class="cd-key"><i class="cd-key-line"></i>Each landmark <i class="cd-key-line cd-key-mean"></i>Mean &minus;16.9%</p>
-                            <svg viewBox="0 0 360 230 " role="img" aria-labelledby="cdr3"><title id="cdr3">Pilot validation: landmark error for 37 paired landmarks across 9 frames, raw mean 25.5 px, processed mean 21.2 px</title><line x1="40" x2="340" y1="196.0" y2="196.0" class="grid"/><text x="34" y="200.0" class="tick" text-anchor="end">0</text><line x1="40" x2="340" y1="144.0" y2="144.0" class="grid"/><text x="34" y="148.0" class="tick" text-anchor="end">40</text><line x1="40" x2="340" y1="92.0" y2="92.0" class="grid"/><text x="34" y="96.0" class="tick" text-anchor="end">80</text><line x1="40" x2="340" y1="40.0" y2="40.0" class="grid"/><text x="34" y="44.0" class="tick" text-anchor="end">120</text><line x1="80" x2="300" y1="171.6" y2="181.6" class="pair"/><line x1="80" x2="300" y1="190.2" y2="190.2" class="pair"/><line x1="80" x2="300" y1="184.5" y2="181.3" class="pair"/><line x1="80" x2="300" y1="180.5" y2="174.0" class="pair"/><line x1="80" x2="300" y1="173.7" y2="178.5" class="pair"/><line x1="80" x2="300" y1="181.5" y2="185.0" class="pair"/><line x1="80" x2="300" y1="161.9" y2="171.1" class="pair"/><line x1="80" x2="300" y1="170.3" y2="170.2" class="pair"/><line x1="80" x2="300" y1="172.2" y2="177.6" class="pair"/><line x1="80" x2="300" y1="173.6" y2="172.2" class="pair"/><line x1="80" x2="300" y1="176.4" y2="180.2" class="pair"/><line x1="80" x2="300" y1="179.3" y2="181.9" class="pair"/><line x1="80" x2="300" y1="127.3" y2="157.0" class="pair"/><line x1="80" x2="300" y1="123.4" y2="119.3" class="pair"/><line x1="80" x2="300" y1="168.9" y2="172.9" class="pair"/><line x1="80" x2="300" y1="159.1" y2="157.7" class="pair"/><line x1="80" x2="300" y1="139.2" y2="140.3" class="pair"/><line x1="80" x2="300" y1="186.4" y2="181.8" class="pair"/><line x1="80" x2="300" y1="17.8" y2="30.2" class="pair"/><line x1="80" x2="300" y1="100.0" y2="123.9" class="pair"/><line x1="80" x2="300" y1="189.6" y2="187.4" class="pair"/><line x1="80" x2="300" y1="182.1" y2="180.7" class="pair"/><line x1="80" x2="300" y1="154.4" y2="152.0" class="pair"/><line x1="80" x2="300" y1="156.2" y2="163.2" class="pair"/><line x1="80" x2="300" y1="27.1" y2="185.0" class="pair"/><line x1="80" x2="300" y1="176.5" y2="125.2" class="pair"/><line x1="80" x2="300" y1="181.4" y2="185.2" class="pair"/><line x1="80" x2="300" y1="132.6" y2="127.1" class="pair"/><line x1="80" x2="300" y1="171.5" y2="181.3" class="pair"/><line x1="80" x2="300" y1="189.8" y2="187.5" class="pair"/><line x1="80" x2="300" y1="192.7" y2="192.4" class="pair"/><line x1="80" x2="300" y1="186.5" y2="194.3" class="pair"/><line x1="80" x2="300" y1="192.5" y2="190.6" class="pair"/><line x1="80" x2="300" y1="194.7" y2="192.8" class="pair"/><line x1="80" x2="300" y1="180.1" y2="185.0" class="pair"/><line x1="80" x2="300" y1="188.2" y2="187.7" class="pair"/><line x1="80" x2="300" y1="192.2" y2="188.6" class="pair"/><line x1="80" x2="300" y1="162.9" y2="168.5" class="mean"/><circle cx="80" cy="162.9" r="6" fill="#5b8fd0" class="ring"><title>Raw mean error: 25.49 px</title></circle><circle cx="300" cy="168.5" r="6" fill="#d9687a" class="ring"><title>Processed mean error: 21.19 px</title></circle><text x="90" y="148.9" class="val" text-anchor="start">25.5 px</text><text x="290" y="154.5" class="val" text-anchor="end">21.2 px</text><text x="80" y="218" class="lab" text-anchor="middle">Raw</text><text x="300" y="218" class="lab" text-anchor="middle">Processed</text></svg>
-                        </figure>
-                    </div>
 
                 <a class="cd-back" href="portfolio.html"><span>&larr;</span> Back to Portfolio</a>
             </section>
